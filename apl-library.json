@@ -1,0 +1,20 @@
+{
+  "name": "myrtui",
+  "package": "myrtui",
+  "version": "1.0.0",
+  "title": "مكتبة myrtui للغة APL",
+  "description": "مكتبة myrtui للغة APL. كلمات عربية للغة APL تلف حزمة myrtui.",
+  "entry": "myrtui_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "myrtui"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "myrtui"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-myrtui"
+}
